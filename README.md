@@ -7,7 +7,7 @@ Node.js v24.18.0 to /usr/local/bin/node
 npm v11.16.0 to /usr/local/bin/npm
 
 npm install
-bpm run dev
+npm run dev
 
 ### layout.tsx & page.tsx notes
 ---
